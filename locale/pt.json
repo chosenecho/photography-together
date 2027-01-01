@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Fotografar juntos (Em teste)",
+    "description": "Compare fotos localmente e guarde escolhas e novas tomadas. Até 12 fotos. Somente prévias são salvas."
+  },
+  "tools": {
+    "photo_desk": {
+      "title": "Fotografar juntos",
+      "description": "Compare fotos localmente e guarde escolhas e novas tomadas. Até 12 fotos. Somente prévias são salvas."
+    }
+  },
+  "ui": {
+    "lang": "pt",
+    "add": "Adicionar fotos",
+    "new": "Novo grupo",
+    "save": "Salvar aqui",
+    "saved": "Salvo",
+    "collapse": "Recolher",
+    "expand": "Expandir",
+    "close": "Fechar",
+    "delete": "Excluir grupo",
+    "remove": "Remover",
+    "withdraw": "Apagar motivo",
+    "select": "Minha escolha",
+    "recommend": "Sugestão da IA",
+    "note": "Meu motivo",
+    "retake": "Refazer foto",
+    "left": "Esquerda",
+    "right": "Direita",
+    "swap": "Trocar",
+    "undo": "Desfazer",
+    "apply": "Aplicar",
+    "cancel": "Cancelar",
+    "reopen": "Reabrir grupos",
+    "retry": "Repetir limpeza",
+    "vision": "Verificar modelo visual",
+    "task": "O que observar? Informe as restrições.",
+    "send": "Enviar uma vez",
+    "warning": "As prévias completas marcadas na ordem exibida e este texto serão enviados. Rostos, textos e locais podem aparecer. O DSH salva cópias. Cancelar ou excluir não recupera o envio.",
+    "pending": "Processando ou editando",
+    "offline": "Sem conexão. Comparação local disponível.",
+    "stale": "Dados alterados. Confira novamente.",
+    "invalid": "Confira a entrada ou os números das fotos.",
+    "storage": "Falha ao salvar. Confira o espaço.",
+    "frozen": "Limpeza incompleta. Dados podem permanecer após reiniciar. Tente de novo.",
+    "unavailable": "Destinatário desconhecido ou sem suporte visual.",
+    "visionError": "Resultado incerto. Pode ter sido enviado. Sem reenvio automático.",
+    "discard": "Descartar alterações não salvas?",
+    "missing": "Prévia ausente",
+    "open": "Abrir",
+    "read": "Ver",
+    "compare": "Comparar",
+    "zoom": "Zoom",
+    "unconfirmed": "Dados alterados. Confira novamente.",
+    "saveCopy": "Salvar como novo grupo",
+    "conflict": "Alterações salvas em outra janela. Salve uma cópia ou reabra.",
+    "dirty": "Alterações não salvas"
+  }
+}

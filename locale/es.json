@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Fotografía en compañía (En pruebas)",
+    "description": "Compara fotos localmente y guarda referencias y elecciones. Hasta 12 fotos. Solo se guardan vistas previas."
+  },
+  "tools": {
+    "photo_desk": {
+      "title": "Fotografía en compañía",
+      "description": "Compara fotos localmente y guarda referencias y elecciones. Hasta 12 fotos. Solo se guardan vistas previas."
+    }
+  },
+  "ui": {
+    "lang": "es",
+    "add": "Añadir fotos",
+    "new": "Nuevo grupo",
+    "save": "Guardar aquí",
+    "saved": "Guardado",
+    "collapse": "Contraer",
+    "expand": "Expandir",
+    "close": "Cerrar",
+    "delete": "Eliminar grupo",
+    "remove": "Quitar",
+    "withdraw": "Borrar motivo",
+    "select": "Mi elección",
+    "recommend": "Sugerencia de IA",
+    "note": "Mi motivo",
+    "retake": "Repetir toma",
+    "left": "Izquierda",
+    "right": "Derecha",
+    "swap": "Intercambiar",
+    "undo": "Deshacer",
+    "apply": "Aplicar",
+    "cancel": "Cancelar",
+    "reopen": "Reabrir grupos",
+    "retry": "Reintentar limpieza",
+    "vision": "Verificar modelo visual",
+    "task": "¿Qué quieres observar? Indica las limitaciones.",
+    "send": "Enviar una vez",
+    "warning": "Se envían las vistas completas marcadas en orden de pantalla y este texto. Pueden verse caras, textos y lugares. DSH guarda copias. Cancelar o borrar no recupera lo enviado.",
+    "pending": "Procesando o edición pendiente",
+    "offline": "Sin conexión. Comparación local disponible.",
+    "stale": "Hubo cambios. Revisa de nuevo.",
+    "invalid": "Revisa los datos o números de foto.",
+    "storage": "Error de almacenamiento. Comprueba el espacio.",
+    "frozen": "Limpieza incompleta. Pueden quedar datos al reiniciar. Reintenta.",
+    "unavailable": "Destino desconocido o sin visión.",
+    "visionError": "Resultado sin confirmar. Quizá se envió. Sin reintento automático.",
+    "discard": "¿Descartar cambios sin guardar?",
+    "missing": "Vista ausente",
+    "open": "Abrir",
+    "read": "Ver",
+    "compare": "Comparar",
+    "zoom": "Ampliar",
+    "unconfirmed": "Hubo cambios. Revisa de nuevo.",
+    "saveCopy": "Guardar como grupo nuevo",
+    "conflict": "Otra ventana guardó cambios. Guarda una copia o vuelve a abrir.",
+    "dirty": "Cambios sin guardar"
+  }
+}

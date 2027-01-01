@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Gemeinsam fotografieren (Im Test)",
+    "description": "Fotos lokal vergleichen und Auswahl und neue Aufnahmen festhalten. Bis zu 12 Fotos. Nur Vorschauen werden gespeichert."
+  },
+  "tools": {
+    "photo_desk": {
+      "title": "Gemeinsam fotografieren",
+      "description": "Fotos lokal vergleichen und Auswahl und neue Aufnahmen festhalten. Bis zu 12 Fotos. Nur Vorschauen werden gespeichert."
+    }
+  },
+  "ui": {
+    "lang": "de",
+    "add": "Fotos hinzufügen",
+    "new": "Neue Gruppe",
+    "save": "Lokal speichern",
+    "saved": "Gespeichert",
+    "collapse": "Einklappen",
+    "expand": "Ausklappen",
+    "close": "Schließen",
+    "delete": "Gruppe löschen",
+    "remove": "Entfernen",
+    "withdraw": "Grund löschen",
+    "select": "Meine Wahl",
+    "recommend": "KI-Vorschlag",
+    "note": "Mein Grund",
+    "retake": "Neuaufnahme",
+    "left": "Links",
+    "right": "Rechts",
+    "swap": "Tauschen",
+    "undo": "Rückgängig",
+    "apply": "Übernehmen",
+    "cancel": "Abbrechen",
+    "reopen": "Gruppen öffnen",
+    "retry": "Bereinigung wiederholen",
+    "vision": "Bildmodell prüfen",
+    "task": "Worauf achten? Einschränkungen angeben.",
+    "send": "Einmal senden",
+    "warning": "Markierte vollständige Vorschauen in Anzeigereihenfolge und dieser Text werden gesendet. Gesichter, Texte und Orte können sichtbar sein. DSH speichert Kopien. Abbruch oder Löschen holt Gesendetes nicht zurück.",
+    "pending": "In Arbeit oder Änderung offen",
+    "offline": "Offline. Lokaler Vergleich möglich.",
+    "stale": "Zustand geändert. Erneut prüfen.",
+    "invalid": "Eingabe oder Bildnummern prüfen.",
+    "storage": "Speicherfehler. Platz prüfen.",
+    "frozen": "Bereinigung unvollständig. Daten können nach Neustart verbleiben. Erneut versuchen.",
+    "unavailable": "Empfänger unbekannt oder keine Bildunterstützung.",
+    "visionError": "Ergebnis unbestätigt. Eventuell gesendet. Keine automatische Wiederholung.",
+    "discard": "Ungespeicherte Änderungen verwerfen?",
+    "missing": "Vorschau fehlt",
+    "open": "Öffnen",
+    "read": "Ansehen",
+    "compare": "Vergleichen",
+    "zoom": "Zoom",
+    "unconfirmed": "Zustand geändert. Erneut prüfen.",
+    "saveCopy": "Als neue Gruppe speichern",
+    "conflict": "In anderem Fenster gespeichert. Kopie speichern oder erneut öffnen.",
+    "dirty": "Ungespeicherte Änderungen"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Photography Together (In testing)",
+    "description": "Compare locally and track retakes and choices. Up to 12 photos. Only previews are saved."
+  },
+  "tools": {
+    "photo_desk": {
+      "title": "Photography Together",
+      "description": "Compare locally and track retakes and choices. Up to 12 photos. Only previews are saved."
+    }
+  },
+  "ui": {
+    "lang": "en",
+    "add": "Add photos",
+    "new": "New group",
+    "save": "Save locally",
+    "saved": "Saved",
+    "collapse": "Collapse",
+    "expand": "Expand",
+    "close": "Close",
+    "delete": "Delete group",
+    "remove": "Remove",
+    "withdraw": "Withdraw reason",
+    "select": "My pick",
+    "recommend": "AI suggestion",
+    "note": "My reason",
+    "retake": "Retake",
+    "left": "Left",
+    "right": "Right",
+    "swap": "Swap",
+    "undo": "Undo",
+    "apply": "Apply",
+    "cancel": "Cancel",
+    "reopen": "Reopen saved groups",
+    "retry": "Retry cleanup",
+    "vision": "Check vision model",
+    "task": "What should the model look for? Include any constraints.",
+    "send": "Send once",
+    "warning": "Full checked previews in screen order and this prompt will be sent. Faces, text and places may be visible. DSH stores copies. Canceling or deleting cannot recall delivered data.",
+    "pending": "Working or edit pending",
+    "offline": "Offline. Local comparison available.",
+    "stale": "State changed. Check again.",
+    "invalid": "Check input or image numbers.",
+    "storage": "Local storage failed. Check space and retry.",
+    "frozen": "Cleanup incomplete. Old data may return after restart. Retry.",
+    "unavailable": "Unknown recipient or no vision support.",
+    "visionError": "No confirmed result. Data may have been sent. No automatic retry.",
+    "discard": "Discard unsaved changes?",
+    "missing": "Missing preview",
+    "open": "Open",
+    "read": "Read",
+    "compare": "Compare",
+    "zoom": "Zoom",
+    "unconfirmed": "State changed. Check again.",
+    "saveCopy": "Save as new group",
+    "conflict": "Saved in another window. Save a copy or reopen.",
+    "dirty": "Unsaved changes"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "dsh-photography-together",
+  "version": "0.1.0",
+  "description": "Photography Together \u00b7 Local photo comparison and retakes",
+  "type": "module",
+  "repository": "https://github.com/ChosenEcho/photography-together",
+  "license": "SEE LICENSE IN LICENSE",
+  "icon": "./icons/icon.png",
+  "engines": {
+    "dsh": "0.4.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./client": "./bundle.js",
+    "./typert": "./wire.mjs",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.mjs",
+    "hub.mjs",
+    "src/vision.mjs",
+    "wire.mjs",
+    "bundle.js",
+    "THIRD_PARTY_NOTICES.md",
+    "cordis.patch.yml",
+    "icons",
+    "locale",
+    "docs",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "npm run regression",
+    "regression": "node tests/regression/run.mjs",
+    "build": "node build.mjs"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-api-remote-access",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

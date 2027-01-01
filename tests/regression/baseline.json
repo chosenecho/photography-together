@@ -1,0 +1,32 @@
+{
+  "package": "dsh-photography-together",
+  "cases": {
+    "contract.test.mjs": [
+      "L2 visible page takes over waiting and offered work",
+      "L0 bundle licenses",
+      "L0 identity and entry points",
+      "L0 eight languages",
+      "L0 baseline detects omissions and failures",
+      "L2 package contains runtime resources",
+      "L2 bundle registers tab and tool view",
+      "L2 session isolation and duplicate receipts",
+      "L2 abort before dispatch and timeout"
+    ],
+    "photo.test.mjs": [
+      "L2 PH05 stale and targeted cleanup preserve drafts",
+      "L1 PH04 single B plus C and failed import history",
+      "L1 PH05 dirty tool discard requires explicit boolean",
+      "L2 PH05 copy blocked after cleanup even without notification",
+      "L1 PH01 private selected previews and notes never returned",
+      "L1 PH02 PH04 independent recommendation and takeover",
+      "L1 PH03 reference cycle and zoom",
+      "L2 PH05 PH06 saved group restores only on request and blocks stale edits",
+      "L2 PH05 cleanup interrupted after durable lock survives restart",
+      "L2 PH05 failed save and pre-lock freeze retry",
+      "L2 PH01 isolated single call with ordered images and no tools",
+      "L2 PH01 switch during attachment staging, revoke and stale session",
+      "L2 PH01 refuse unknown and text-only routes, never resend failed request",
+      "L2 PH02 reject invalid model selection and duplicate dispatch"
+    ]
+  }
+}

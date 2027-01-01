@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Photographier ensemble (En test)",
+    "description": "Comparez les photos en local et gardez vos choix et reprises. 12 photos maximum. Seuls les aperçus sont enregistrés."
+  },
+  "tools": {
+    "photo_desk": {
+      "title": "Photographier ensemble",
+      "description": "Comparez les photos en local et gardez vos choix et reprises. 12 photos maximum. Seuls les aperçus sont enregistrés."
+    }
+  },
+  "ui": {
+    "lang": "fr",
+    "add": "Ajouter des photos",
+    "new": "Nouveau groupe",
+    "save": "Enregistrer ici",
+    "saved": "Enregistré",
+    "collapse": "Réduire",
+    "expand": "Développer",
+    "close": "Fermer",
+    "delete": "Supprimer le groupe",
+    "remove": "Retirer",
+    "withdraw": "Effacer le motif",
+    "select": "Mon choix",
+    "recommend": "Suggestion IA",
+    "note": "Mon motif",
+    "retake": "Reprise",
+    "left": "À gauche",
+    "right": "À droite",
+    "swap": "Permuter",
+    "undo": "Annuler la modification",
+    "apply": "Appliquer",
+    "cancel": "Annuler",
+    "reopen": "Rouvrir les groupes",
+    "retry": "Réessayer le nettoyage",
+    "vision": "Vérifier le modèle visuel",
+    "task": "Que faut-il observer ? Précisez les contraintes.",
+    "send": "Envoyer une fois",
+    "warning": "Les aperçus cochés en entier et ce texte seront envoyés dans l’ordre affiché. Visages, textes et lieux peuvent être visibles. DSH garde des copies. Annuler ou supprimer ne rappelle pas les données envoyées.",
+    "pending": "Traitement ou édition en cours",
+    "offline": "Hors ligne. Comparaison locale disponible.",
+    "stale": "Des changements ont eu lieu. Vérifiez à nouveau.",
+    "invalid": "Vérifiez la saisie ou les numéros des photos.",
+    "storage": "Échec du stockage. Vérifiez l’espace disponible.",
+    "frozen": "Nettoyage incomplet. Des données peuvent rester après redémarrage. Réessayez.",
+    "unavailable": "Destinataire inconnu ou images non prises en charge.",
+    "visionError": "Résultat incertain. Envoi possible. Aucune relance automatique.",
+    "discard": "Abandonner les modifications non enregistrées ?",
+    "missing": "Aperçu absent",
+    "open": "Ouvrir",
+    "read": "Voir",
+    "compare": "Comparer",
+    "zoom": "Zoom",
+    "unconfirmed": "Des changements ont eu lieu. Vérifiez à nouveau.",
+    "saveCopy": "Enregistrer un nouveau groupe",
+    "conflict": "Modifications dans une autre fenêtre. Enregistrez une copie ou rouvrez le groupe.",
+    "dirty": "Modifications non enregistrées"
+  }
+}
